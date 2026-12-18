@@ -1,5 +1,21 @@
 {
+  "name": "ecommerce-catalog-cleaner",
+  "version": "2.0.0",
+  "description": "Limpia, normaliza y valida catálogos CSV de proveedores, Shopify, WooCommerce y PrestaShop antes de importarlos.",
+  "bin": {
+    "catalog-cleaner": "bin/catalog-cleaner.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "limpiar": "node bin/catalog-cleaner.js",
+    "demo": "node bin/catalog-cleaner.js examples/catalogo_proveedor_original.csv --config examples/configuracion-demo.json --salida examples/resultado",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
-    "csv": "^6.6.4"
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0"
   }
 }

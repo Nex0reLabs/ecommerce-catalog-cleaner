@@ -1,0 +1,8 @@
+node_modules/
+# Catálogos de clientes: no se suben al repositorio
+clientes/
+privado/
+*.xlsx
+.env
+.DS_Store
+Thumbs.db

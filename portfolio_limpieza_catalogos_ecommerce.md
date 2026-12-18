@@ -6,7 +6,7 @@ Antes de importar productos, muchas tiendas online reciben archivos de proveedor
 
 ## Solución
 
-Desarrollé una herramienta en Node.js que procesa automáticamente un CSV de proveedor. En esta demostración, partí de un archivo desordenado con 15 productos. La herramienta exporta el catálogo normalizado en `catalogo_limpio_v3.csv` y genera `informe_catalogo_v1.txt`, con las incidencias que la tienda debe revisar antes de importar.
+Desarrollé una herramienta en Node.js que procesa automáticamente un CSV de proveedor. En esta demostración, partí de un archivo desordenado con 15 productos. La herramienta exporta el catálogo normalizado (`examples/resultado/catalogo_proveedor_original_limpio.csv`), un CSV de revisión y un informe HTML y de texto con las incidencias que la tienda debe revisar antes de importar.
 
 ## Qué detecta y corrige
 

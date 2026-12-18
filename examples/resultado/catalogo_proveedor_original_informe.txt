@@ -1,0 +1,58 @@
+AUDITORÍA DEL CATÁLOGO · catalogo_proveedor_original.csv
+
+Filas analizadas: 15
+OK: 6 · REVISAR: 8 · ERROR: 1
+Filas corregidas automáticamente: 15
+
+INCIDENCIAS POR TIPO (filas afectadas)
+- SKU o nombre duplicado: 2
+- Posibles variantes sin agrupar: 3
+- SKU con formato dudoso: 1
+- Fichas con campos vacíos: 4
+- Tallas por confirmar: 3
+- Faltan datos obligatorios: 1
+- Colores por confirmar: 1
+
+CALIDAD DE LAS FICHAS
+- Sin descripción: 1
+- Nombres en MAYÚSCULAS: 4
+
+COLUMNAS DETECTADAS
+- SKU: ref_prov
+- nombre: articulo
+- marca: marca
+- categoría: familia
+- color: col
+- tallas: talla_disp
+- descripción: detalle
+
+FILAS QUE REQUIEREN ATENCIÓN
+
+Fila 2 · REVISAR · SKU: NX-041 · ZAP RUN PULSE H NEG
+  - SKU muy similar a nx041
+  - Posible variante asociada: nx041-B
+Fila 7 · REVISAR · SKU: JKT 902 · Cortavientos VIENTO
+  - SKU con espacios internos: "JKT 902"
+  - Campo vacío: descripción
+Fila 8 · REVISAR · SKU: nx041 · pulse running hombre negro
+  - Confirmar significado del rango de tallas: 40-43
+  - SKU muy similar a NX-041
+  - Posible variante asociada: nx041-B
+Fila 10 · REVISAR · SKU: A.009 · SUD CAP. NUBE gris
+  - Confirmar equivalencia de talla: mediana
+  - Confirmar equivalencia de talla: grande
+Fila 11 · ERROR · SKU: sin SKU · Top Aero tirantes
+  - Falta SKU
+Fila 13 · REVISAR · SKU: nx041-B · PULSE RUN H BLANCO
+  - Posible variante de NX-041
+  - Posible variante de nx041
+Fila 14 · REVISAR · SKU: 2-300 · PANT TRK BASE
+  - Campo vacío: color
+Fila 15 · REVISAR · SKU: ORT_56 · zapatilla pista Set
+  - Campo vacío: marca
+  - Campo vacío: tallas
+Fila 16 · REVISAR · SKU: s0x-13 · Calc. ritmo pack 3
+  - Confirmar color: "varios" no indica un color concreto
+  - Confirmar significado del rango de tallas: 35-38
+  - Confirmar significado del rango de tallas: 39-42
+  - Campo vacío: categoría
