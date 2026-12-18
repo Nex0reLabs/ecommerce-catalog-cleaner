@@ -1,0 +1,25 @@
+{
+  "obligatorias": ["sku", "nombre"],
+  "recomendadas": ["marca", "categoria", "color", "talla", "descripcion"],
+  "marcas": {
+    "nivexo": "Nivexo",
+    "orvanta": "Orvanta",
+    "velkora": "Velkora"
+  },
+  "categorias": {
+    "calzado run": "Zapatillas running",
+    "zapatillas running": "Zapatillas running",
+    "running": "Zapatillas running",
+    "trail shoes": "Zapatillas trail",
+    "zapas": "Zapatillas",
+    "mallas": "Mallas",
+    "chaquetas dep.": "Chaquetas deportivas",
+    "pantalon corto": "Pantalones cortos",
+    "sudadera": "Sudaderas",
+    "top deportivo": "Tops deportivos",
+    "camisetas": "Camisetas",
+    "textil sup": "Camisetas",
+    "pantalones": "Pantalones",
+    "calzado indoor": "Calzado de interior"
+  }
+}
